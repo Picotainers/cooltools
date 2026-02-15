@@ -1,5 +1,5 @@
 # cooltools
-Small, distroless-when-possible container for `cooltools`.
+Small compatibility-focused container for `cooltools`.
 
 ## how to use
 ```bash

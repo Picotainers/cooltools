@@ -1,4 +1,4 @@
-name: Build and Publish Distroless cooltools
+name: Build and Publish cooltools
 
 on:
   push:
