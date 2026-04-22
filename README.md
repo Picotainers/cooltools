@@ -1,7 +1,14 @@
 # cooltools
 Small compatibility-focused container for `cooltools`.
 
-## how to use
+## Quick Usage
+
 ```bash
-docker run --rm -v "$(pwd):/data" picotainers/cooltools:latest --help
+# Pull the image
+docker pull ghcr.io/picotainers/cooltools:latest
+
+# Run the tool
+docker run --rm ghcr.io/picotainers/cooltools:latest cooltools --help
 ```
+
+cooltools provides analysis utilities for Hi-C contact map data in COOL format.
